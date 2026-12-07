@@ -41,13 +41,8 @@ The split is stratified: 72% train (19,841), 8% validation (2,205) and 20% test 
 ```
 .
 ├── malaria-cell-image-classification.ipynb   # full pipeline: data, training, evaluation, plots
-├── results/
-│   ├── comprehensive_results.csv             # test metrics for all five models
-│   ├── benchmark_summary.txt                 # dataset, configuration and top-3 summary
-│   └── densenet201_summary.txt               # example model architecture summary
 ├── figures/                                  # training curves, confusion matrices, ROC curves
-├── report/
-│   └── Deep_Learning_Project_Report.pdf      # full written report
+├── Deep_Learning_Project_Report.pdf      # full written report
 └── README.md
 ```
 
